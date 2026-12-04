@@ -1,0 +1,11 @@
+package ma.ensaf.school.repository;
+
+import ma.ensaf.school.entity.Filiere;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface FiliereRepository extends JpaRepository<Filiere, Long> {
+
+    List<Filiere> findAllByOrderByNameAsc();
+}
